@@ -2,3 +2,5 @@ ignored:
   - DL3059 # Multiple consecutive `RUN` instructions. We ignore this because we want to cache as many RUN stages as possible.
   - DL3008 # Pin versions in apt-get install.
   - DL3028 # Pin versions in gem install.
+  - DL3064 # Sensitive data in ARG/ENV. False positive on `ENV USERNAME`, which is just the app user's name.
+  - DL3066 # Non-numeric user-id. The user is created with an explicit UID/GID (USER_UID/USER_GID), so the name always resolves.
