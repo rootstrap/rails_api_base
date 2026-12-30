@@ -1,4 +1,4 @@
-ARG RUBY_VERSION=4.0.5
+ARG RUBY_VERSION=4.1.0
 ARG NODE_VERSION=22.7.0
 
 # Use Node image so we can pull the binaries from here.
