@@ -12,6 +12,9 @@
 
 $font-icon: 'Font Awesome 7 Free';
 
+// arctic_admin 4.4.1 defines $box-shadow here but forgets to import it from its variables index.
+@import 'arctic_admin/src/scss/variables/box_shadows';
+
 // Active Admin's got SASS!
 @import 'arctic_admin/src/scss/main';
 
